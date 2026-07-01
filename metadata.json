@@ -1,0 +1,8 @@
+{
+  "name": "實證醫學互動學習平台",
+  "description": "專為臨床檢索初學者設計的實證醫學 (EBM) 互動學習平台，提供沉浸式的前後測評估、PICO模型拆解、布林邏輯、MeSH主題詞查詢與PubMed模擬檢索。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
